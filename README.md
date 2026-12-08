@@ -183,7 +183,6 @@ mvn package         # Package
 - `commerce_charity_v1_oas3.yaml` — Charity V1
 - `commerce_taxonomy_v1_oas3.yaml` — Taxonomy V1
 - `sell_metadata_v1_oas3.yaml` — Metadata V1
-- `eBay_Graph.graphqls` — eBay Graph schema
 
 ## Dependencies
 
