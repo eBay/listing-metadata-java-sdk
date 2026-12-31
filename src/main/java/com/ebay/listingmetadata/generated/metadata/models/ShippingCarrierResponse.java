@@ -22,7 +22,7 @@ import java.util.HashMap;
 import java.util.Map;
 import java.util.Objects;
 /**
- * This type provides applicable shipping carrier metadata for returned for the marketplace.
+ * This type provides applicable shipping carrier metadata returned for the marketplace.
  */
 @jakarta.annotation.Generated("com.microsoft.kiota")
 public class ShippingCarrierResponse implements AdditionalDataHolder, Parsable {

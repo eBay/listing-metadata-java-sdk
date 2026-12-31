@@ -35,7 +35,7 @@ public class ItemConditionDescriptorValueConstraint implements AdditionalDataHol
      */
     private String applicableToConditionDescriptorId;
     /**
-     * This array is returned if the corresponding condition descriptor value is required for one or more associated condition descriptor values that must also be specified in a listing. The condition descriptor values IDs for the associated condition descriptor values are returned here.
+     * This array is returned if the corresponding condition descriptor value is required for one or more associated condition descriptor values that must also be specified in a listing. The condition descriptor value IDs for the associated condition descriptor values are returned here.
      */
     private java.util.List<String> applicableToConditionDescriptorValueIds;
     /**
@@ -71,7 +71,7 @@ public class ItemConditionDescriptorValueConstraint implements AdditionalDataHol
         return this.applicableToConditionDescriptorId;
     }
     /**
-     * Gets the applicableToConditionDescriptorValueIds property value. This array is returned if the corresponding condition descriptor value is required for one or more associated condition descriptor values that must also be specified in a listing. The condition descriptor values IDs for the associated condition descriptor values are returned here.
+     * Gets the applicableToConditionDescriptorValueIds property value. This array is returned if the corresponding condition descriptor value is required for one or more associated condition descriptor values that must also be specified in a listing. The condition descriptor value IDs for the associated condition descriptor values are returned here.
      * @return a {@link java.util.List<String>}
      */
     @jakarta.annotation.Nullable
@@ -114,7 +114,7 @@ public class ItemConditionDescriptorValueConstraint implements AdditionalDataHol
         this.applicableToConditionDescriptorId = value;
     }
     /**
-     * Sets the applicableToConditionDescriptorValueIds property value. This array is returned if the corresponding condition descriptor value is required for one or more associated condition descriptor values that must also be specified in a listing. The condition descriptor values IDs for the associated condition descriptor values are returned here.
+     * Sets the applicableToConditionDescriptorValueIds property value. This array is returned if the corresponding condition descriptor value is required for one or more associated condition descriptor values that must also be specified in a listing. The condition descriptor value IDs for the associated condition descriptor values are returned here.
      * @param value Value to set for the applicableToConditionDescriptorValueIds property.
      */
     public void setApplicableToConditionDescriptorValueIds(@jakarta.annotation.Nullable final java.util.List<String> value) {

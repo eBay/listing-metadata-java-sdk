@@ -31,7 +31,7 @@ public class ItemConditionDescriptorValue implements AdditionalDataHolder, Parsa
      */
     private Map<String, Object> additionalData;
     /**
-     * Additional information about the the condition of the item that is not included in the &lt;b&gt;conditionDescriptorValueHelpText&lt;/b&gt; field.
+     * Additional information about the condition of the item that is not included in the &lt;b&gt;conditionDescriptorValueHelpText&lt;/b&gt; field.
      */
     private java.util.List<String> conditionDescriptorValueAdditionalHelpText;
     /**
@@ -75,7 +75,7 @@ public class ItemConditionDescriptorValue implements AdditionalDataHolder, Parsa
         return this.additionalData;
     }
     /**
-     * Gets the conditionDescriptorValueAdditionalHelpText property value. Additional information about the the condition of the item that is not included in the &lt;b&gt;conditionDescriptorValueHelpText&lt;/b&gt; field.
+     * Gets the conditionDescriptorValueAdditionalHelpText property value. Additional information about the condition of the item that is not included in the &lt;b&gt;conditionDescriptorValueHelpText&lt;/b&gt; field.
      * @return a {@link java.util.List<String>}
      */
     @jakarta.annotation.Nullable
@@ -149,7 +149,7 @@ public class ItemConditionDescriptorValue implements AdditionalDataHolder, Parsa
         this.additionalData = value;
     }
     /**
-     * Sets the conditionDescriptorValueAdditionalHelpText property value. Additional information about the the condition of the item that is not included in the &lt;b&gt;conditionDescriptorValueHelpText&lt;/b&gt; field.
+     * Sets the conditionDescriptorValueAdditionalHelpText property value. Additional information about the condition of the item that is not included in the &lt;b&gt;conditionDescriptorValueHelpText&lt;/b&gt; field.
      * @param value Value to set for the conditionDescriptorValueAdditionalHelpText property.
      */
     public void setConditionDescriptorValueAdditionalHelpText(@jakarta.annotation.Nullable final java.util.List<String> value) {

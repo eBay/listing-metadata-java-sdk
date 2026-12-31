@@ -35,7 +35,7 @@ public class AspectValueDistribution implements AdditionalDataHolder, Parsable {
      */
     private String localizedAspectValue;
     /**
-     * The number of times the value of &lt;strong&gt;localizedAspectValue&lt;/strong&gt; has been used for eBay product listings. By comparing this quantity to the &lt;strong&gt;matchCount&lt;/strong&gt; for other values of the same aspect, you can present a histogram of the values to sellers, who can use that information to select which aspect value is most appropriate for their product. You can then include the user-selected value in the the &lt;strong&gt;search&lt;/strong&gt; call&apos;s &lt;strong&gt;aspect_filter&lt;/strong&gt; parameter to refine your search.
+     * The number of times the value of &lt;strong&gt;localizedAspectValue&lt;/strong&gt; has been used for eBay product listings. By comparing this quantity to the &lt;strong&gt;matchCount&lt;/strong&gt; for other values of the same aspect, you can present a histogram of the values to sellers, who can use that information to select which aspect value is most appropriate for their product. You can then include the user-selected value in the &lt;strong&gt;search&lt;/strong&gt; call&apos;s &lt;strong&gt;aspect_filter&lt;/strong&gt; parameter to refine your search.
      */
     private Integer matchCount;
     /**
@@ -87,7 +87,7 @@ public class AspectValueDistribution implements AdditionalDataHolder, Parsable {
         return this.localizedAspectValue;
     }
     /**
-     * Gets the matchCount property value. The number of times the value of &lt;strong&gt;localizedAspectValue&lt;/strong&gt; has been used for eBay product listings. By comparing this quantity to the &lt;strong&gt;matchCount&lt;/strong&gt; for other values of the same aspect, you can present a histogram of the values to sellers, who can use that information to select which aspect value is most appropriate for their product. You can then include the user-selected value in the the &lt;strong&gt;search&lt;/strong&gt; call&apos;s &lt;strong&gt;aspect_filter&lt;/strong&gt; parameter to refine your search.
+     * Gets the matchCount property value. The number of times the value of &lt;strong&gt;localizedAspectValue&lt;/strong&gt; has been used for eBay product listings. By comparing this quantity to the &lt;strong&gt;matchCount&lt;/strong&gt; for other values of the same aspect, you can present a histogram of the values to sellers, who can use that information to select which aspect value is most appropriate for their product. You can then include the user-selected value in the &lt;strong&gt;search&lt;/strong&gt; call&apos;s &lt;strong&gt;aspect_filter&lt;/strong&gt; parameter to refine your search.
      * @return a {@link Integer}
      */
     @jakarta.annotation.Nullable
@@ -128,7 +128,7 @@ public class AspectValueDistribution implements AdditionalDataHolder, Parsable {
         this.localizedAspectValue = value;
     }
     /**
-     * Sets the matchCount property value. The number of times the value of &lt;strong&gt;localizedAspectValue&lt;/strong&gt; has been used for eBay product listings. By comparing this quantity to the &lt;strong&gt;matchCount&lt;/strong&gt; for other values of the same aspect, you can present a histogram of the values to sellers, who can use that information to select which aspect value is most appropriate for their product. You can then include the user-selected value in the the &lt;strong&gt;search&lt;/strong&gt; call&apos;s &lt;strong&gt;aspect_filter&lt;/strong&gt; parameter to refine your search.
+     * Sets the matchCount property value. The number of times the value of &lt;strong&gt;localizedAspectValue&lt;/strong&gt; has been used for eBay product listings. By comparing this quantity to the &lt;strong&gt;matchCount&lt;/strong&gt; for other values of the same aspect, you can present a histogram of the values to sellers, who can use that information to select which aspect value is most appropriate for their product. You can then include the user-selected value in the &lt;strong&gt;search&lt;/strong&gt; call&apos;s &lt;strong&gt;aspect_filter&lt;/strong&gt; parameter to refine your search.
      * @param value Value to set for the matchCount property.
      */
     public void setMatchCount(@jakarta.annotation.Nullable final Integer value) {
