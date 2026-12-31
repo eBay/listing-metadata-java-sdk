@@ -18,7 +18,7 @@ import com.microsoft.kiota.serialization.ValuedEnum;
 import java.util.Objects;
 
 /**
- * An enum list that defines the values you can supply for specifying a return. | - **REPLACEMENT**: This value indicates that the buy may request a replacement instead of a monetary refund if they return an item. This value is valid only within the US marketplace.
+ * An enum list that defines the values you can supply for specifying a return. | - **REPLACEMENT**: This value indicates that the buyer may request a replacement instead of a monetary refund if they return an item. This value is valid only within the US marketplace.
  */
 @jakarta.annotation.Generated("com.microsoft.kiota")
 public enum ReturnMethodEnum implements ValuedEnum {

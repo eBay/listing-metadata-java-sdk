@@ -103,7 +103,7 @@ public class MotorsListingPolicy implements AdditionalDataHolder, Parsable {
      */
     private Boolean epidSupported;
     /**
-     * This field indicates whether or not the category supports the use of a K type to identify the cars and trucks compatible with a motor vehicle part or accessory. Only the AU, DE, ES, FR, IT, and UK marketplaces support the use of K types. See &lt;a href=&quot;/api-docs/user-guides/static/trading-user-guide/manually-specify-compatibility.html#ktype&quot; target=&quot;_blank&quot;&gt;Compatibility by K type&lt;/a&gt; for more information
+     * This field indicates whether or not the category supports the use of a K type to identify the cars and trucks compatible with a motor vehicle part or accessory. Only the AU, DE, ES, FR, IT, and UK marketplaces support the use of K types. See &lt;a href=&quot;/api-docs/user-guides/static/trading-user-guide/manually-specify-compatibility.html#ktype&quot; target=&quot;_blank&quot;&gt;Compatibility by K type&lt;/a&gt; for more information.
      */
     private Boolean kTypeSupported;
     /**
@@ -111,7 +111,7 @@ public class MotorsListingPolicy implements AdditionalDataHolder, Parsable {
      */
     private java.util.List<LocalListingDistance> localListingDistances;
     /**
-     * Specifies whether this category supports Motor Local Market Classified Ad listings.
+     * Specifies whether this category supports Motors Local Market Classified Ad listings.
      */
     private AdFormatEnabledEnum localMarketAdFormatEnabled;
     /**
@@ -151,7 +151,7 @@ public class MotorsListingPolicy implements AdditionalDataHolder, Parsable {
      */
     private Boolean localMarketNonSubscription;
     /**
-     * Indicates if the payment method should be displayed to the user for this category in an Motors Local Market Classified Ad listing. Even if enabled, checkout may or may not be enabled.
+     * Indicates if the payment method should be displayed to the user for this category in a Motors Local Market Classified Ad listing. Even if enabled, checkout may or may not be enabled.
      */
     private ClassifiedAdPaymentMethodEnabledEnum localMarketPaymentMethodCheckOutEnabled;
     /**
@@ -167,11 +167,11 @@ public class MotorsListingPolicy implements AdditionalDataHolder, Parsable {
      */
     private Boolean localMarketRegularSubscription;
     /**
-     * Specifies the whether this category allows seller-level contact information for Motors Local Market Classified Ad listings.
+     * Specifies whether this category allows seller-level contact information for Motors Local Market Classified Ad listings.
      */
     private Boolean localMarketSellerContactDetailsEnabled;
     /**
-     * Indicates if shipping methods should be displayed to the user for this category in an Motors Local Market Classified Ad listing. Even if enabled, checkout may or may not be enabled.
+     * Indicates if shipping methods should be displayed to the user for this category in a Motors Local Market Classified Ad listing. Even if enabled, checkout may or may not be enabled.
      */
     private Boolean localMarketShippingMethodEnabled;
     /**
@@ -448,7 +448,7 @@ public class MotorsListingPolicy implements AdditionalDataHolder, Parsable {
         return deserializerMap;
     }
     /**
-     * Gets the kTypeSupported property value. This field indicates whether or not the category supports the use of a K type to identify the cars and trucks compatible with a motor vehicle part or accessory. Only the AU, DE, ES, FR, IT, and UK marketplaces support the use of K types. See &lt;a href=&quot;/api-docs/user-guides/static/trading-user-guide/manually-specify-compatibility.html#ktype&quot; target=&quot;_blank&quot;&gt;Compatibility by K type&lt;/a&gt; for more information
+     * Gets the kTypeSupported property value. This field indicates whether or not the category supports the use of a K type to identify the cars and trucks compatible with a motor vehicle part or accessory. Only the AU, DE, ES, FR, IT, and UK marketplaces support the use of K types. See &lt;a href=&quot;/api-docs/user-guides/static/trading-user-guide/manually-specify-compatibility.html#ktype&quot; target=&quot;_blank&quot;&gt;Compatibility by K type&lt;/a&gt; for more information.
      * @return a {@link Boolean}
      */
     @jakarta.annotation.Nullable
@@ -464,7 +464,7 @@ public class MotorsListingPolicy implements AdditionalDataHolder, Parsable {
         return this.localListingDistances;
     }
     /**
-     * Gets the localMarketAdFormatEnabled property value. Specifies whether this category supports Motor Local Market Classified Ad listings.
+     * Gets the localMarketAdFormatEnabled property value. Specifies whether this category supports Motors Local Market Classified Ad listings.
      * @return a {@link AdFormatEnabledEnum}
      */
     @jakarta.annotation.Nullable
@@ -544,7 +544,7 @@ public class MotorsListingPolicy implements AdditionalDataHolder, Parsable {
         return this.localMarketNonSubscription;
     }
     /**
-     * Gets the localMarketPaymentMethodCheckOutEnabled property value. Indicates if the payment method should be displayed to the user for this category in an Motors Local Market Classified Ad listing. Even if enabled, checkout may or may not be enabled.
+     * Gets the localMarketPaymentMethodCheckOutEnabled property value. Indicates if the payment method should be displayed to the user for this category in a Motors Local Market Classified Ad listing. Even if enabled, checkout may or may not be enabled.
      * @return a {@link ClassifiedAdPaymentMethodEnabledEnum}
      */
     @jakarta.annotation.Nullable
@@ -576,7 +576,7 @@ public class MotorsListingPolicy implements AdditionalDataHolder, Parsable {
         return this.localMarketRegularSubscription;
     }
     /**
-     * Gets the localMarketSellerContactDetailsEnabled property value. Specifies the whether this category allows seller-level contact information for Motors Local Market Classified Ad listings.
+     * Gets the localMarketSellerContactDetailsEnabled property value. Specifies whether this category allows seller-level contact information for Motors Local Market Classified Ad listings.
      * @return a {@link Boolean}
      */
     @jakarta.annotation.Nullable
@@ -584,7 +584,7 @@ public class MotorsListingPolicy implements AdditionalDataHolder, Parsable {
         return this.localMarketSellerContactDetailsEnabled;
     }
     /**
-     * Gets the localMarketShippingMethodEnabled property value. Indicates if shipping methods should be displayed to the user for this category in an Motors Local Market Classified Ad listing. Even if enabled, checkout may or may not be enabled.
+     * Gets the localMarketShippingMethodEnabled property value. Indicates if shipping methods should be displayed to the user for this category in a Motors Local Market Classified Ad listing. Even if enabled, checkout may or may not be enabled.
      * @return a {@link Boolean}
      */
     @jakarta.annotation.Nullable
@@ -877,7 +877,7 @@ public class MotorsListingPolicy implements AdditionalDataHolder, Parsable {
         this.epidSupported = value;
     }
     /**
-     * Sets the kTypeSupported property value. This field indicates whether or not the category supports the use of a K type to identify the cars and trucks compatible with a motor vehicle part or accessory. Only the AU, DE, ES, FR, IT, and UK marketplaces support the use of K types. See &lt;a href=&quot;/api-docs/user-guides/static/trading-user-guide/manually-specify-compatibility.html#ktype&quot; target=&quot;_blank&quot;&gt;Compatibility by K type&lt;/a&gt; for more information
+     * Sets the kTypeSupported property value. This field indicates whether or not the category supports the use of a K type to identify the cars and trucks compatible with a motor vehicle part or accessory. Only the AU, DE, ES, FR, IT, and UK marketplaces support the use of K types. See &lt;a href=&quot;/api-docs/user-guides/static/trading-user-guide/manually-specify-compatibility.html#ktype&quot; target=&quot;_blank&quot;&gt;Compatibility by K type&lt;/a&gt; for more information.
      * @param value Value to set for the kTypeSupported property.
      */
     public void setKTypeSupported(@jakarta.annotation.Nullable final Boolean value) {
@@ -891,7 +891,7 @@ public class MotorsListingPolicy implements AdditionalDataHolder, Parsable {
         this.localListingDistances = value;
     }
     /**
-     * Sets the localMarketAdFormatEnabled property value. Specifies whether this category supports Motor Local Market Classified Ad listings.
+     * Sets the localMarketAdFormatEnabled property value. Specifies whether this category supports Motors Local Market Classified Ad listings.
      * @param value Value to set for the localMarketAdFormatEnabled property.
      */
     public void setLocalMarketAdFormatEnabled(@jakarta.annotation.Nullable final AdFormatEnabledEnum value) {
@@ -961,7 +961,7 @@ public class MotorsListingPolicy implements AdditionalDataHolder, Parsable {
         this.localMarketNonSubscription = value;
     }
     /**
-     * Sets the localMarketPaymentMethodCheckOutEnabled property value. Indicates if the payment method should be displayed to the user for this category in an Motors Local Market Classified Ad listing. Even if enabled, checkout may or may not be enabled.
+     * Sets the localMarketPaymentMethodCheckOutEnabled property value. Indicates if the payment method should be displayed to the user for this category in a Motors Local Market Classified Ad listing. Even if enabled, checkout may or may not be enabled.
      * @param value Value to set for the localMarketPaymentMethodCheckOutEnabled property.
      */
     public void setLocalMarketPaymentMethodCheckOutEnabled(@jakarta.annotation.Nullable final ClassifiedAdPaymentMethodEnabledEnum value) {
@@ -989,14 +989,14 @@ public class MotorsListingPolicy implements AdditionalDataHolder, Parsable {
         this.localMarketRegularSubscription = value;
     }
     /**
-     * Sets the localMarketSellerContactDetailsEnabled property value. Specifies the whether this category allows seller-level contact information for Motors Local Market Classified Ad listings.
+     * Sets the localMarketSellerContactDetailsEnabled property value. Specifies whether this category allows seller-level contact information for Motors Local Market Classified Ad listings.
      * @param value Value to set for the localMarketSellerContactDetailsEnabled property.
      */
     public void setLocalMarketSellerContactDetailsEnabled(@jakarta.annotation.Nullable final Boolean value) {
         this.localMarketSellerContactDetailsEnabled = value;
     }
     /**
-     * Sets the localMarketShippingMethodEnabled property value. Indicates if shipping methods should be displayed to the user for this category in an Motors Local Market Classified Ad listing. Even if enabled, checkout may or may not be enabled.
+     * Sets the localMarketShippingMethodEnabled property value. Indicates if shipping methods should be displayed to the user for this category in a Motors Local Market Classified Ad listing. Even if enabled, checkout may or may not be enabled.
      * @param value Value to set for the localMarketShippingMethodEnabled property.
      */
     public void setLocalMarketShippingMethodEnabled(@jakarta.annotation.Nullable final Boolean value) {

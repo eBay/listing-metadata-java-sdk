@@ -35,7 +35,7 @@ public class CategoryPolicy implements AdditionalDataHolder, Parsable {
      */
     private Boolean autoPayEnabled;
     /**
-     * If this field is returned as true, the corresponding category supports business-to-business (B2B) VAT listings. If this field is not present, the category does not B2B VAT listings. This field is not returned when false. This feature is applicable to the eBay Germany (DE), Austria (AT), and Switzerland (CH) sites only.
+     * If this field is returned as true, the corresponding category supports business-to-business (B2B) VAT listings. If this field is not present, the category does not support B2B VAT listings. This field is not returned when false. This feature is applicable to the eBay Germany (DE), Austria (AT), and Switzerland (CH) sites only.
      */
     private Boolean b2bVatEnabled;
     /**
@@ -135,7 +135,7 @@ public class CategoryPolicy implements AdditionalDataHolder, Parsable {
         return this.autoPayEnabled;
     }
     /**
-     * Gets the b2bVatEnabled property value. If this field is returned as true, the corresponding category supports business-to-business (B2B) VAT listings. If this field is not present, the category does not B2B VAT listings. This field is not returned when false. This feature is applicable to the eBay Germany (DE), Austria (AT), and Switzerland (CH) sites only.
+     * Gets the b2bVatEnabled property value. If this field is returned as true, the corresponding category supports business-to-business (B2B) VAT listings. If this field is not present, the category does not support B2B VAT listings. This field is not returned when false. This feature is applicable to the eBay Germany (DE), Austria (AT), and Switzerland (CH) sites only.
      * @return a {@link Boolean}
      */
     @jakarta.annotation.Nullable
@@ -338,7 +338,7 @@ public class CategoryPolicy implements AdditionalDataHolder, Parsable {
         this.autoPayEnabled = value;
     }
     /**
-     * Sets the b2bVatEnabled property value. If this field is returned as true, the corresponding category supports business-to-business (B2B) VAT listings. If this field is not present, the category does not B2B VAT listings. This field is not returned when false. This feature is applicable to the eBay Germany (DE), Austria (AT), and Switzerland (CH) sites only.
+     * Sets the b2bVatEnabled property value. If this field is returned as true, the corresponding category supports business-to-business (B2B) VAT listings. If this field is not present, the category does not support B2B VAT listings. This field is not returned when false. This feature is applicable to the eBay Germany (DE), Austria (AT), and Switzerland (CH) sites only.
      * @param value Value to set for the b2bVatEnabled property.
      */
     public void setB2bVatEnabled(@jakarta.annotation.Nullable final Boolean value) {

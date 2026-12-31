@@ -35,7 +35,7 @@ public class PropertyValuesRequest implements AdditionalDataHolder, Parsable {
      */
     private String categoryId;
     /**
-     * This array can be used to specify the compatibility properties used limit the result set. Only values associated with the specified name-value pairs will be returned in the response.&lt;br&gt;&lt;br&gt;For example, if the &lt;b&gt;propertyName&lt;/b&gt; is set to &lt;code&gt;Make&lt;/code&gt; and the &lt;b&gt;propertyValue&lt;/b&gt; is set to &lt;code&gt;Honda&lt;/code&gt;, only compatible Honda vehicles will be returned.
+     * This array can be used to specify the compatibility properties used to limit the result set. Only values associated with the specified name-value pairs will be returned in the response.&lt;br&gt;&lt;br&gt;For example, if the &lt;b&gt;propertyName&lt;/b&gt; is set to &lt;code&gt;Make&lt;/code&gt; and the &lt;b&gt;propertyValue&lt;/b&gt; is set to &lt;code&gt;Honda&lt;/code&gt;, only compatible Honda vehicles will be returned.
      */
     private java.util.List<PropertyFilterInner> propertyFilters;
     /**
@@ -92,7 +92,7 @@ public class PropertyValuesRequest implements AdditionalDataHolder, Parsable {
         return deserializerMap;
     }
     /**
-     * Gets the propertyFilters property value. This array can be used to specify the compatibility properties used limit the result set. Only values associated with the specified name-value pairs will be returned in the response.&lt;br&gt;&lt;br&gt;For example, if the &lt;b&gt;propertyName&lt;/b&gt; is set to &lt;code&gt;Make&lt;/code&gt; and the &lt;b&gt;propertyValue&lt;/b&gt; is set to &lt;code&gt;Honda&lt;/code&gt;, only compatible Honda vehicles will be returned.
+     * Gets the propertyFilters property value. This array can be used to specify the compatibility properties used to limit the result set. Only values associated with the specified name-value pairs will be returned in the response.&lt;br&gt;&lt;br&gt;For example, if the &lt;b&gt;propertyName&lt;/b&gt; is set to &lt;code&gt;Make&lt;/code&gt; and the &lt;b&gt;propertyValue&lt;/b&gt; is set to &lt;code&gt;Honda&lt;/code&gt;, only compatible Honda vehicles will be returned.
      * @return a {@link java.util.List<PropertyFilterInner>}
      */
     @jakarta.annotation.Nullable
@@ -142,7 +142,7 @@ public class PropertyValuesRequest implements AdditionalDataHolder, Parsable {
         this.categoryId = value;
     }
     /**
-     * Sets the propertyFilters property value. This array can be used to specify the compatibility properties used limit the result set. Only values associated with the specified name-value pairs will be returned in the response.&lt;br&gt;&lt;br&gt;For example, if the &lt;b&gt;propertyName&lt;/b&gt; is set to &lt;code&gt;Make&lt;/code&gt; and the &lt;b&gt;propertyValue&lt;/b&gt; is set to &lt;code&gt;Honda&lt;/code&gt;, only compatible Honda vehicles will be returned.
+     * Sets the propertyFilters property value. This array can be used to specify the compatibility properties used to limit the result set. Only values associated with the specified name-value pairs will be returned in the response.&lt;br&gt;&lt;br&gt;For example, if the &lt;b&gt;propertyName&lt;/b&gt; is set to &lt;code&gt;Make&lt;/code&gt; and the &lt;b&gt;propertyValue&lt;/b&gt; is set to &lt;code&gt;Honda&lt;/code&gt;, only compatible Honda vehicles will be returned.
      * @param value Value to set for the propertyFilters property.
      */
     public void setPropertyFilters(@jakarta.annotation.Nullable final java.util.List<PropertyFilterInner> value) {
